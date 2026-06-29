@@ -1,0 +1,8 @@
+com\secretary\knowledge\domain\ConfidenceLevel.class
+com\secretary\knowledge\domain\MemorySource.class
+com\secretary\knowledge\domain\Memory.class
+com\secretary\knowledge\application\package-info.class
+com\secretary\knowledge\domain\MemoryId.class
+com\secretary\knowledge\api\package-info.class
+com\secretary\knowledge\domain\MemoryType.class
+com\secretary\knowledge\infrastructure\package-info.class

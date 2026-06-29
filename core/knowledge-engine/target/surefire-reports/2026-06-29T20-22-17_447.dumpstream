@@ -1,0 +1,5 @@
+# Created at 2026-06-29T20:22:17.572
+Boot Manifest-JAR contains absolute paths in classpath 'D:\OneDrive\Desktop\Secretary_Starter_Kit_Skeleton\Secretary_Starter_Kit_Skeleton\secretary\core\knowledge-engine\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+
